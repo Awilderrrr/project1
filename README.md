@@ -97,3 +97,18 @@ Modifying protected files will result in automatic academic integrity violation
 Implementation (70%): Function correctness, file operations, error handling
 
 Interview (30%): Code explanation and live coding challenge
+
+
+1. Game Concept: What's your RPG world about? My RPG world centers around a traditional fantasy setting where players create and level up their own heroes. Warriors, Mages, Rogues, and Clerics. each with their own unique stat growth patterns.
+
+2. Design Choices: Why did you choose your stat formulas? I chose my stat formulas to reflect each class’s natural strengths.
+   
+3. Bonus Creative Features: Did you add anything unique? Ensured level-up mutates the same character rather than creating a copy.
+
+4. AI Usage: What AI Assistance Did You Use and Where? AI helped me with debugging certain problems I had in my code. It also helped me with the load character function.
+
+5. How to Run: Clear Instructions for Testing Your Code. Clone or open the project folder. Run the tests. The character creation summary printed to the terminal. A demonstration of saving, loading, and leveling up a character.
+
+
+
+
